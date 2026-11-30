@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conheça os cursos, a mentoria e os materiais do Método BIG Seller com Juliana Franco. Aprenda a vender online, encontrar fornecedores e importar com planejamento.">
+  <meta name="theme-color" content="#0B234A">
+  <title>Juliana Franco | Método BIG Seller</title>
+  <style>
+    :root{
+      --navy:#0B234A; --pink:#FF2D7A; --pink-dark:#e51d67;
+      --gold:#C9A45C; --cream:#FFF9F4; --ink:#1C2940;
+      --muted:#667085; --line:#E7EAF0; --white:#FFFFFF;
+      --shadow:0 16px 45px rgba(11,35,74,.10);
+      --radius:24px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+    a{color:inherit}
+    .announcement{background:var(--navy);color:#fff;text-align:center;padding:10px 16px;font-size:.85rem;font-weight:700;letter-spacing:.04em}
+    .announcement span{color:#FFD98C}
+    .wrap{width:min(1120px,calc(100% - 36px));margin:auto}
+    header{padding:22px 0;border-bottom:1px solid #f0f1f4;background:rgba(255,255,255,.95)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{font-weight:900;color:var(--navy);letter-spacing:-.04em;font-size:1.1rem;text-decoration:none;line-height:1.1}
+    .brand small{display:block;color:var(--pink);font-size:.68rem;letter-spacing:.16em;margin-top:5px}
+    .nav a.cta{padding:11px 17px;font-size:.9rem}
+    .hero{padding:64px 0 58px;background:radial-gradient(circle at 85% 15%,#fff0f5 0,transparent 30%),linear-gradient(180deg,#fff 0%,#fffaf7 100%)}
+    .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--pink-dark);font-size:.78rem;text-transform:uppercase;letter-spacing:.13em;font-weight:850}
+    .eyebrow:before{content:"";width:28px;height:3px;background:var(--gold);border-radius:9px}
+    h1{font-size:clamp(2.35rem,5vw,4.3rem);line-height:1.06;letter-spacing:-.055em;color:var(--navy);margin:16px 0 20px}
+    h1 em{font-style:normal;color:var(--pink)}
+    .hero p{font-size:1.08rem;color:#526078;max-width:610px;margin:0 0 24px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;border-radius:999px;padding:14px 21px;font-weight:800;text-decoration:none;transition:transform .2s,box-shadow .2s;cursor:pointer}
+    .btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(11,35,74,.14)}
+    .btn-primary{background:var(--pink);color:#fff}
+    .btn-secondary{background:#fff;color:var(--navy);border:1px solid #d9deea}
+    .hero-note{font-size:.85rem!important;margin-top:16px!important;color:#7b8494!important}
+    .portrait-wrap{position:relative;max-width:410px;margin:auto}
+    .portrait-frame{padding:12px;background:#fff;border:1px solid #f0e7df;border-radius:32px;box-shadow:var(--shadow);transform:rotate(1.5deg)}
+    .portrait{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center top;border-radius:23px;background:#f7eee8}
+    .portrait-caption{position:absolute;left:-22px;bottom:28px;background:#fff;border:1px solid #f0e5df;border-radius:18px;padding:14px 18px;box-shadow:var(--shadow);transform:rotate(-2deg)}
+    .portrait-caption strong{display:block;color:var(--navy);font-size:.95rem}
+    .portrait-caption span{font-size:.78rem;color:var(--muted)}
+    .trust-strip{border-top:1px solid #f1e9e4;border-bottom:1px solid #f1e9e4;background:#fff;padding:19px 0}
+    .trust-items{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;color:#526078;font-weight:700;font-size:.9rem}
+    .trust-items span:before{content:"✓";color:var(--pink);font-weight:900;margin-right:8px}
+    section{padding:68px 0}
+    .section-head{text-align:center;max-width:720px;margin:0 auto 34px}
+    .section-head h2{font-size:clamp(1.8rem,3vw,2.7rem);line-height:1.15;letter-spacing:-.04em;color:var(--navy);margin:10px 0 13px}
+    .section-head p{margin:0;color:var(--muted)}
+    .section-head .audience-tag{font-size:1.15rem;font-weight:900;letter-spacing:.14em;gap:12px;margin-top:4px}
+    .section-head .audience-tag:before{width:40px;height:4px}
+    .section-head .audience-tag:after{content:"";width:40px;height:4px;background:var(--gold);border-radius:9px}
+    .section-head .audience-title{font-size:clamp(1.45rem,2.4vw,2.05rem);line-height:1.25;letter-spacing:-.03em;margin:0 0 14px}
+    .products{background:#fbfcff}
+    .product-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+    .product-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:0 8px 26px rgba(11,35,74,.045);display:flex;flex-direction:column;min-width:0}
+    .product-art{min-height:178px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;padding:25px;background:linear-gradient(135deg,#f4f6fb,#fff4f8)}
+    .product-art:before,.product-art:after{content:"";position:absolute;border-radius:50%;border:1px solid rgba(201,164,92,.5)}
+    .product-art:before{width:190px;height:190px;right:-35px;top:-85px}
+    .product-art:after{width:120px;height:120px;left:-35px;bottom:-70px}
+    .art-mark{position:relative;z-index:1;width:94px;height:94px;border-radius:28px;background:#fff;display:grid;place-items:center;color:var(--pink);box-shadow:0 12px 25px rgba(11,35,74,.10);font-size:2rem;font-weight:900}
+    .art-label{position:absolute;z-index:1;bottom:17px;right:18px;font-size:.72rem;font-weight:900;letter-spacing:.15em;color:var(--navy);text-transform:uppercase}
+    .art-mentoria{background:linear-gradient(135deg,#0B234A,#203e70)}
+    .art-mentoria .art-mark{color:var(--gold);background:#fffaf0}
+    .art-mentoria .art-label{color:#fff}
+    .art-import{background:linear-gradient(135deg,#fff2e5,#ffe3ed)}
+    .art-lista{background:linear-gradient(135deg,#eef4ff,#f8faff)}
+    .product-body{padding:24px;display:flex;flex-direction:column;flex:1}
+    .tag{font-size:.72rem;text-transform:uppercase;letter-spacing:.12em;color:var(--pink-dark);font-weight:900}
+    .product-body h3{margin:8px 0 10px;color:var(--navy);font-size:1.35rem;line-height:1.2;letter-spacing:-.025em}
+    .product-body p{margin:0 0 16px;color:#5f6b80;font-size:.94rem}
+    .product-body ul{padding-left:19px;margin:0 0 20px;color:#44516a;font-size:.9rem}
+    .product-body li{margin:5px 0}
+    .price-row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding-top:18px;border-top:1px solid #eef0f4}
+    .price-label{font-size:.72rem;color:#7a8495;text-transform:uppercase;letter-spacing:.08em}
+    .price{display:block;color:var(--navy);font-weight:900;font-size:1.6rem;letter-spacing:-.04em}
+    .price-row .btn{padding:11px 15px;font-size:.88rem;white-space:nowrap}
+    .extra{background:#fff}
+    .extra-card{display:grid;grid-template-columns:1fr 1.1fr;gap:32px;align-items:center;border:1px solid #f0e3d6;background:linear-gradient(120deg,#fff9f4,#fff);border-radius:28px;padding:32px;box-shadow:0 10px 30px rgba(11,35,74,.04)}
+    .extra-badge{display:inline-block;background:#fff0f5;color:var(--pink-dark);font-size:.75rem;font-weight:900;letter-spacing:.12em;padding:7px 11px;border-radius:99px;text-transform:uppercase}
+    .extra-card h3{font-size:1.8rem;color:var(--navy);line-height:1.15;letter-spacing:-.04em;margin:14px 0}
+    .extra-card p{color:#59667c}
+    .extra-card ul{padding-left:20px;color:#44516a}
+    .extra-price{font-size:1.8rem;color:var(--navy);font-weight:900}
+    .about{background:var(--navy);color:#fff}
+    .about-grid{display:grid;grid-template-columns:1fr}
+    .about-mark{height:180px;border:1px solid rgba(255,255,255,.2);border-radius:28px;display:grid;place-items:center;background:rgba(255,255,255,.06);color:#ffd98c;font-size:3.5rem;font-weight:900;letter-spacing:-.08em}
+    .about h2{font-size:clamp(1.8rem,3vw,2.7rem);letter-spacing:-.04em;line-height:1.15;margin:10px 0 15px}
+    .about p{color:#e1e7f1}
+    .about .eyebrow{color:#ffd98c}
+    .about .eyebrow:before{background:var(--pink)}
+    .about-list{margin-top:22px;max-width:640px}
+    .about .about-list li{color:#fff;font-size:1.1rem;font-weight:600;line-height:1.5;border-bottom:0;padding:8px 0 8px 32px}
+    .about .about-list li:before{color:#FFD98C;top:8px;font-size:1.1rem}
+    .about p{color:#f1f4f9;font-size:1.05rem;line-height:1.65}
+    .social{background:#fff9f4;text-align:center}
+    .social h2{color:var(--navy);font-size:clamp(1.8rem,3vw,2.5rem);letter-spacing:-.04em;margin:10px 0}
+    .social p{color:var(--muted);max-width:680px;margin:0 auto 22px}
+    footer{background:#071a38;color:#dbe3ef;padding:26px 0;font-size:.83rem}
+    .footer-row{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:center}
+    .footer-row strong{color:#fff}
+    .disclaimer{font-size:.78rem;color:#8e9bb0;max-width:760px;margin-top:8px}
+    .audience{background:#fff}
+    .audience-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+    .audience-card{border:1px solid var(--line);border-radius:20px;padding:22px;background:#fff}
+    .audience-card .num{display:grid;place-items:center;width:42px;height:42px;border-radius:14px;background:#fff0f5;color:var(--pink-dark);font-weight:900;margin-bottom:14px}
+    .audience-card h3{font-size:1.02rem;color:var(--navy);line-height:1.25;margin:0 0 8px}
+    .audience-card p{font-size:.9rem;color:var(--muted);margin:0}
+    .learning{background:#f6f8fc}
+    .learning-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    .learning-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:25px}
+    .learning-card h3{color:var(--navy);margin:0 0 12px;font-size:1.2rem}
+    .check-list{list-style:none;padding:0;margin:0}
+    .check-list li{padding:9px 0 9px 29px;position:relative;color:#526078;border-bottom:1px solid #f0f2f6}
+    .check-list li:last-child{border-bottom:0}
+    .check-list li:before{content:"✓";position:absolute;left:0;top:9px;color:var(--pink);font-weight:900}
+    .included{background:#fff}
+    .included-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+    .included-card{padding:24px;border-radius:20px;background:linear-gradient(145deg,#fff9f4,#fff);border:1px solid #f0e7df}
+    .included-card h3{margin:0 0 9px;color:var(--navy);font-size:1.08rem}
+    .included-card p{margin:0;color:#5f6b80;font-size:.93rem}
+    .investment{background:var(--navy);color:#fff}
+    .investment .section-head h2{color:#fff}
+    .investment .section-head p{color:#dbe3ef}
+    .investment-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+    .investment-item{background:#fff;color:var(--navy);border-radius:18px;padding:20px;text-align:center}
+    .investment-item span{display:block;color:var(--pink-dark);font-weight:800;font-size:.78rem;text-transform:uppercase;letter-spacing:.08em}
+    .investment-item strong{display:block;font-size:1.4rem;margin:8px 0 14px}
+    .investment-item .btn{width:100%;padding:11px 12px;font-size:.86rem}
+    .policy{background:#fff9f4}
+    .policy-card{max-width:850px;margin:auto;border:1px solid #f0e3d6;background:#fff;border-radius:22px;padding:28px}
+    .policy-card h3{margin:0 0 10px;color:var(--navy)}
+    .policy-card p{margin:0;color:#59667c}
+    .faq{background:#f6f8fc}
+    .faq-list{max-width:850px;margin:auto;display:grid;gap:12px}
+    .faq details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+    .faq summary{cursor:pointer;color:var(--navy);font-weight:800}
+    .faq details p{margin:12px 0 0;color:#59667c}
+    @media(max-width:1060px){
+      .price-row{flex-direction:column;align-items:stretch}.price-row .btn{width:100%;justify-content:center}
+    }
+    @media(max-width:800px){
+      .hero{padding:42px 0}.hero-grid{grid-template-columns:1fr;gap:34px}.hero-copy{text-align:center}.hero-copy .eyebrow{justify-content:center}.hero p{margin-left:auto;margin-right:auto}.actions{justify-content:center}.portrait-wrap{max-width:340px}
+      .product-grid{grid-template-columns:1fr}.extra-card{grid-template-columns:1fr;padding:24px}.about-grid{grid-template-columns:1fr}.about-mark{height:120px}.audience-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.included-grid{grid-template-columns:1fr}.investment-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    }
+    @media(max-width:480px){
+      .wrap{width:min(100% - 26px,1120px)}header{padding:16px 0}.nav a.cta{padding:10px 12px;font-size:.78rem}.brand{font-size:1rem}.hero h1{font-size:2.35rem}.hero p{font-size:1rem}.portrait-caption{left:-5px}.trust-items{gap:12px;font-size:.82rem}section{padding:48px 0}.product-body{padding:20px}.price-row{align-items:flex-start;flex-direction:column}.price-row .btn{width:100%}.audience-grid{grid-template-columns:1fr}.learning-grid{grid-template-columns:1fr}.investment-grid{grid-template-columns:1fr}.policy-card{padding:22px}
+    }
+    /* ===== Black Friday — Combo BIG Seller ===== */
+    .bf{position:relative;overflow:hidden;padding:48px 0 44px;color:#fff;background:radial-gradient(circle at 12% 0%,rgba(255,45,122,.28) 0,transparent 38%),radial-gradient(circle at 92% 100%,rgba(201,164,92,.22) 0,transparent 40%),linear-gradient(135deg,#071a38 0%,#0B234A 55%,#132f5e 100%)}
+    .bf:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:44px 44px;-webkit-mask-image:linear-gradient(180deg,#000,transparent 85%);mask-image:linear-gradient(180deg,#000,transparent 85%);pointer-events:none}
+    .bf:after{content:"";position:absolute;right:-120px;top:-120px;width:360px;height:360px;border-radius:50%;border:1px solid rgba(201,164,92,.35);box-shadow:0 0 0 40px rgba(201,164,92,.05),0 0 0 90px rgba(201,164,92,.03);pointer-events:none}
+    .bf .wrap{position:relative;z-index:1}
+    .bf-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+    .bf-badge{display:inline-flex;align-items:center;gap:10px;background:var(--pink);color:#fff;font-weight:900;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;padding:8px 14px;border-radius:999px;box-shadow:0 8px 24px rgba(255,45,122,.35)}
+    .bf-badge b{color:#FFD98C}
+    .bf-badge i{font-style:normal;width:8px;height:8px;border-radius:50%;background:#FFD98C;animation:bfPulse 1.6s infinite}
+    @keyframes bfPulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.7)}}
+    .bf h2{font-size:clamp(2rem,4.4vw,3.5rem);line-height:1.04;letter-spacing:-.05em;margin:18px 0 14px;font-weight:900}
+    .bf h2 span{display:block;color:var(--gold);background:linear-gradient(90deg,#E9CC8A,#C9A45C 60%,#f3dca5);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;font-size:.62em;letter-spacing:-.03em;margin-top:6px}
+    .bf-sub{font-size:1.15rem;font-weight:700;color:#fff;margin:0 0 10px}
+    .bf-sub b{color:#FFD98C}
+    .bf-combo{display:grid;grid-template-columns:1fr auto 1fr;align-items:stretch;gap:12px;margin-top:22px;max-width:620px}
+    .bf-item{display:flex;align-items:flex-start;gap:12px;text-align:left;background:rgba(255,255,255,.07);border:2px solid rgba(201,164,92,.55);border-radius:18px;padding:16px}
+    .bf-item strong{display:block;color:#fff;font-size:1.08rem;line-height:1.2;margin-bottom:4px}
+    .bf-item div span{display:block;color:#e3e9f3;font-size:1rem;line-height:1.4}
+    .bf-num{flex:0 0 auto;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--pink);color:#fff;font-weight:900;font-size:1.05rem}
+    .bf-plus{align-self:center;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,#f3dca5,#C9A45C);color:var(--navy);font-weight:900;font-size:1.6rem;line-height:1}
+    .bf-equal{grid-column:1/-1;margin:4px 0 0;text-align:center;background:rgba(255,45,122,.16);border:2px dashed rgba(255,45,122,.75);border-radius:14px;padding:12px 14px;color:#fff;font-weight:800;font-size:1.08rem}
+    .bf-equal span{color:#FFD98C;font-weight:900;margin-right:6px}
+    .bf-equal b{color:#FFD98C;font-size:1.15em}
+    .bf-card{position:relative;background:linear-gradient(160deg,rgba(255,255,255,.10),rgba(255,255,255,.04));border:1px solid rgba(201,164,92,.55);border-radius:26px;padding:28px 26px 24px;text-align:center;box-shadow:0 24px 60px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.12);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+    .bf-seal{position:absolute;top:-16px;right:18px;background:linear-gradient(135deg,#f3dca5,#C9A45C);color:var(--navy);font-weight:900;font-size:.74rem;letter-spacing:.06em;padding:8px 12px;border-radius:999px;box-shadow:0 8px 20px rgba(201,164,92,.35);transform:rotate(3deg)}
+    .bf-call{display:block;color:#FFD98C;font-size:.74rem;font-weight:900;letter-spacing:.16em;text-transform:uppercase}
+    .bf-two{display:block;margin-top:12px;color:#fff;font-weight:800;font-size:1.05rem}
+    .bf-old{display:block;margin-top:6px;color:#9fb0cb;font-size:1rem}
+    .bf-old s{text-decoration-color:var(--pink);text-decoration-thickness:2px}
+    .bf-new{display:block;color:var(--pink);font-weight:900;font-size:clamp(2.8rem,5.5vw,3.8rem);line-height:1;letter-spacing:-.05em;margin:6px 0 20px;text-shadow:0 6px 30px rgba(255,45,122,.35)}
+    .bf-new small{font-size:.42em;letter-spacing:0;vertical-align:.9em;margin-right:4px}
+    .bf-save{display:inline-block;margin:8px 0 18px;background:rgba(255,45,122,.14);border:1px dashed rgba(255,45,122,.7);color:#ffd1e2;font-weight:900;font-size:.82rem;letter-spacing:.08em;padding:6px 12px;border-radius:10px}
+    .bf-btn{display:flex;width:100%;align-items:center;justify-content:center;gap:10px;background:linear-gradient(135deg,#FF2D7A,#e51d67);color:#fff;text-decoration:none;font-weight:900;font-size:1.02rem;letter-spacing:.02em;text-transform:uppercase;padding:18px 20px;border-radius:16px;box-shadow:0 14px 34px rgba(255,45,122,.45),inset 0 -3px 0 rgba(0,0,0,.15);transition:transform .2s,box-shadow .2s;line-height:1.25}
+    .bf-btn:hover{transform:translateY(-2px);box-shadow:0 18px 40px rgba(255,45,122,.55),inset 0 -3px 0 rgba(0,0,0,.15)}
+    .bf-btn:focus-visible{outline:3px solid #FFD98C;outline-offset:3px}
+    .bf-safe{display:block;margin-top:12px;font-size:.78rem;color:#9fb0cb}
+    .bf-details{margin-top:30px;border-top:1px solid rgba(201,164,92,.3);padding-top:18px}
+    .bf-details summary{list-style:none;cursor:pointer;display:flex;width:fit-content;max-width:100%;margin:0 auto;align-items:center;justify-content:center;gap:12px;color:var(--navy);background:linear-gradient(135deg,#f3dca5,#C9A45C);font-weight:900;font-size:1.12rem;padding:16px 28px;border-radius:14px;box-shadow:0 10px 26px rgba(201,164,92,.35),inset 0 -3px 0 rgba(0,0,0,.12);transition:transform .2s,box-shadow .2s;text-align:center}
+    .bf-details summary::-webkit-details-marker{display:none}
+    .bf-details summary:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(201,164,92,.45),inset 0 -3px 0 rgba(0,0,0,.12)}
+    .bf-details summary:focus-visible{outline:3px solid #fff;outline-offset:3px}
+    .bf-details summary .bf-arrow{font-size:1.2em}
+    .bf-details summary .bf-arrow{display:inline-block;transition:transform .25s}
+    .bf-details[open] summary .bf-arrow{transform:rotate(180deg)}
+    .bf-details[open] summary .bf-open{display:none}
+    .bf-details:not([open]) summary .bf-close{display:none}
+    .bf-lead-m{display:none;color:#c9d4e6;margin:14px 0 0}
+    .bf-cols{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+    .bf-col{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:22px}
+    .bf-col h3{margin:0 0 4px;font-size:1.05rem;letter-spacing:.02em;color:#fff}
+    .bf-col .bf-kicker{display:block;color:var(--pink);font-weight:900;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+    .bf-col ul{list-style:none;padding:0;margin:12px 0 0}
+    .bf-col li{position:relative;padding:7px 0 7px 26px;color:#d6dfec;font-size:.93rem;border-bottom:1px solid rgba(255,255,255,.07)}
+    .bf-col li:last-child{border-bottom:0}
+    .bf-col li:before{content:"✓";position:absolute;left:0;top:7px;color:var(--gold);font-weight:900}
+    .bf-col .bf-note{margin:12px 0 0;font-size:.88rem;color:#f1e4c6;background:rgba(201,164,92,.12);border-left:3px solid var(--gold);padding:10px 12px;border-radius:0 10px 10px 0}
+    .bf-why{margin-top:22px;text-align:center;background:linear-gradient(120deg,rgba(255,45,122,.16),rgba(201,164,92,.12));border:1px solid rgba(201,164,92,.4);border-radius:22px;padding:26px 22px}
+    .bf-why h3{margin:0 0 8px;font-size:clamp(1.2rem,2.4vw,1.6rem);letter-spacing:-.02em;color:#fff}
+    .bf-why p{margin:0 auto 18px;color:#d6dfec;max-width:620px}
+    .bf-why .bf-btn{max-width:460px;margin:auto}
+    @media(max-width:800px){
+      .bf{padding:26px 0 30px}.bf-grid{grid-template-columns:1fr;gap:22px}.bf-copy{text-align:center}
+      .bf h2{margin:14px 0 8px}.bf-sub{font-size:1.05rem;margin:0 auto}.bf-combo{grid-template-columns:1fr;margin:18px auto 0}.bf-plus{justify-self:center;margin:-4px 0}.bf-lead-m{display:block}
+      .bf-cols{grid-template-columns:1fr}.bf-card{padding:24px 18px 18px}.bf:after{width:220px;height:220px;right:-90px;top:-90px}
+    }
+    @media(max-width:480px){
+      .bf h2{font-size:1.85rem}.bf-badge{font-size:.68rem;padding:7px 12px}.bf-new{font-size:2.9rem}.bf-btn{font-size:.92rem;padding:16px 14px}.bf-details summary{width:100%;font-size:1.05rem;padding:16px 14px}.bf-col{padding:18px}.bf-details{margin-top:20px}
+    }
+  </style>
+</head>
+<body>
+  <div class="announcement">MÉTODO BIG SELLER <span>• conhecimento para vender e crescer no online</span></div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#inicio">JULIANA FRANCO<small>MÉTODO BIG SELLER</small></a>
+      <a class="btn btn-primary cta" href="#produtos">Conheça os produtos</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="bf" id="black-friday" aria-labelledby="bf-title">
+      <div class="wrap">
+        <div class="bf-grid">
+          <div class="bf-copy">
+            <span class="bf-badge"><i aria-hidden="true"></i>Black Friday <b>—</b> Oferta especial</span>
+            <h2 id="bf-title">COMBO BIG SELLER <span>Leve 2 cursos e pague só 1!</span></h2>
+            <p class="bf-sub">Aprenda a vender online <b>e</b> a importar seus produtos — tudo em um único combo, por um preço só.</p>
+            <div class="bf-combo">
+              <div class="bf-item">
+                <span class="bf-num">1</span>
+                <div><strong>Método BIG Seller</strong><span>Curso que ensina tudo sobre vendas online, do zero ao avançado.</span></div>
+              </div>
+              <div class="bf-plus" aria-hidden="true">+</div>
+              <div class="bf-item">
+                <span class="bf-num">2</span>
+                <div><strong>Mentoria BIG Seller</strong><span>Mentoria que te ensina importação marítima e importação aérea com agente aduaneiro.</span></div>
+              </div>
+              <p class="bf-equal"><span aria-hidden="true">=</span> Você leva os <b>2</b> e paga o valor de <b>1</b></p>
+            </div>
+          </div>
+
+          <div class="bf-card">
+            <span class="bf-call">Oferta especial de Black Friday</span>
+            <span class="bf-two">2 cursos por apenas</span>
+            <span class="bf-old">De <s>R$ 999</s></span>
+            <span class="bf-new"><small>R$</small>899,00</span>
+            <a class="bf-btn" href="https://pay.kiwify.com.br/SPFLC41" target="_blank" rel="noopener">Quero garantir meu Combo BIG Seller <span aria-hidden="true">→</span></a>
+            <span class="bf-safe">🔒 Checkout seguro pela Kiwify</span>
+          </div>
+        </div>
+
+        <details class="bf-details">
+          <summary><span class="bf-open">Ver detalhes completos da oferta</span><span class="bf-close">Ocultar detalhes</span> <span class="bf-arrow" aria-hidden="true">▾</span></summary>
+          <p class="bf-lead-m">Com o <strong>COMBO BIG SELLER</strong>, você aprende a vender em grandes marketplaces e a importar diretamente de fornecedores internacionais.</p>
+          <div class="bf-cols">
+            <article class="bf-col">
+              <span class="bf-kicker">Formação 1</span>
+              <h3>MÉTODO BIG SELLER — VENDAS ONLINE</h3>
+              <ul>
+                <li>Shopee, TikTok Shop e Kwai.</li>
+                <li>Precificação e estratégias de vendas.</li>
+                <li>Lista de fornecedores.</li>
+                <li>Ferramentas de IA e gestão da operação.</li>
+                <li>Suporte durante sua jornada.</li>
+              </ul>
+            </article>
+            <article class="bf-col">
+              <span class="bf-kicker">Formação 2</span>
+              <h3>MENTORIA BIG SELLER — IMPORTAÇÃO</h3>
+              <ul>
+                <li>Negociação com fornecedores internacionais.</li>
+                <li>Importação aérea, marítima e via container.</li>
+                <li>Fretes, impostos e documentação.</li>
+                <li>Uma reunião online em grupo por mês, sempre na última terça-feira.</li>
+                <li>Participação da nossa Agente Aduaneira com mais de 20 anos de experiência em importação.</li>
+              </ul>
+              <p class="bf-note">Você terá 3 anos de acesso à mentoria, com acompanhamento e orientação para desenvolver autonomia nas suas importações.</p>
+            </article>
+          </div>
+          <div class="bf-why">
+            <h3>POR QUE ESCOLHER UM SE VOCÊ PODE TER OS DOIS?</h3>
+            <p>Aprenda a vender, encontre fornecedores e descubra novos caminhos para expandir seu negócio.</p>
+            <a class="bf-btn" href="https://pay.kiwify.com.br/SPFLC41" target="_blank" rel="noopener">Quero garantir meu Combo BIG Seller <span aria-hidden="true">→</span></a>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="hero" id="inicio">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1>Transforme conhecimento em <em>resultados no online.</em></h1>
+          <p>Oi, eu sou a Juliana Franco. Compartilho estratégias, ferramentas e conhecimentos práticos para ajudar você a começar do zero, evitar erros comuns e construir sua própria operação de vendas.</p>
+          <p class="hero-note">Conteúdo direto ao ponto para você aprender, testar e evoluir no seu negócio.</p>
+        </div>
+        <div class="portrait-wrap">
+          <div class="portrait-frame">
+            <img class="portrait" src="/images/juliana-franco.jpeg" alt="Foto de Juliana Franco">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="trust-strip">
+      <div class="wrap trust-items">
+        <span>Aprendizado prático</span>
+        <span>Estratégia para marketplaces</span>
+        <span>Organização e planejamento</span>
+      </div>
+    </div>
+
+    <section class="audience" id="para-quem">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="audience-title">Conteúdos para diferentes momentos da jornada de quem quer vender online, pesquisar produtos ou entender melhor a importação.</h2>
+          <span class="eyebrow audience-tag">Para quem é</span>
+        </div>
+        <div class="audience-grid">
+          <article class="audience-card"><div class="num">01</div><h3>Quem está começando</h3><p>Quer entender como estruturar uma operação de vendas em marketplaces.</p></article>
+          <article class="audience-card"><div class="num">02</div><h3>Quem já tem uma loja</h3><p>Busca organizar a rotina, analisar produtos e trabalhar melhor a precificação.</p></article>
+          <article class="audience-card"><div class="num">03</div><h3>Quem procura fornecedores</h3><p>Quer ampliar a pesquisa de produtos e encontrar contatos para avaliar oportunidades.</p></article>
+          <article class="audience-card"><div class="num">04</div><h3>Quem quer importar</h3><p>Precisa conhecer etapas, custos e documentos antes de planejar uma compra internacional.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="products" id="produtos">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Veja abaixo todas as soluções que oferecemos separadamente</h2>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-art"><div class="art-mark">BS</div><span class="art-label">Vendas online</span></div>
+            <div class="product-body">
+              <span class="tag">Curso completo</span>
+              <h3>Método BIG Seller — Curso Vendas Online<br>de A a Z</h3>
+              <p>Aprenda a estruturar sua operação e vender nos principais marketplaces, mesmo que esteja começando do zero.</p>
+              <ul>
+                <li>Shopee, TikTok Shop e Kwai Shop</li>
+                <li>Precificação, fornecedores e organização</li>
+                <li>Ferramentas como AvantPro e UpSeller</li>
+                <li>Bônus: primeiros passos na importação aérea</li>
+              </ul>
+              <div class="price-row"><div><span class="price-label">Investimento</span><span class="price">R$ 249,00</span></div><a class="btn btn-primary" href="https://pay.kiwify.com.br/sY53MK3" target="_blank" rel="noopener noreferrer">Quero conhecer</a></div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-art art-mentoria"><div class="art-mark">MB</div><span class="art-label">Importação</span></div>
+            <div class="product-body">
+              <span class="tag">Mentoria completa</span>
+              <h3>Mentoria BIG Seller — Importação aérea e marítima</h3>
+              <p>Prepare-se para importar do exterior com mais estratégia, segurança e planejamento.</p>
+              <ul>
+                <li>Aulas gravadas sobre importação</li>
+                <li>Fundamentos de importação aérea e marítima</li>
+                <li>Negociação, custos, frete, impostos e documentação</li>
+                <li>Reunião online em grupo uma vez por mês</li>
+              </ul>
+              <div class="price-row"><div><span class="price-label">Investimento</span><span class="price">R$ 899,00</span></div><a class="btn btn-primary" href="https://pay.kiwify.com.br/NQmjeGt" target="_blank" rel="noopener noreferrer">Quero conhecer</a></div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-art art-lista"><div class="art-mark">600+</div><span class="art-label">Fornecedores</span></div>
+            <div class="product-body">
+              <span class="tag">Material extra</span>
+              <h3>Lista de Fornecedores</h3>
+              <p>Economize tempo na pesquisa de produtos com listas organizadas para apoiar sua busca por novas oportunidades.</p>
+              <ul>
+                <li>Mais de 600 contatos informados na página</li>
+                <li>Produtos populares em diferentes nichos</li>
+                <li>Bônus de fornecedores de acessórios automotivos</li>
+                <li>Bônus de bijuterias e acessórios</li>
+              </ul>
+              <div class="price-row"><div><span class="price-label">Investimento</span><span class="price">R$ 29,00</span></div><a class="btn btn-primary" href="https://pay.kiwify.com.br/nr9cfRv" target="_blank" rel="noopener noreferrer">Quero conhecer</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="about" id="sobre">
+      <div class="wrap about-grid">
+        <div>
+          <span class="eyebrow">Sobre a Juliana</span>
+          <h2>Meu objetivo com você:</h2>
+          <p>Meu objetivo é compartilhar o que aprendi e apliquei para ajudar você a encontrar caminhos mais claros para começar, organizar e desenvolver seu negócio digital.</p>
+          <p>Ao longo dos conteúdos, você encontra estratégias, ferramentas e orientações práticas sobre marketplaces, pesquisa de produtos, precificação, fornecedores e importação.</p>
+          <ul class="check-list about-list">
+            <li>Aprenda a organizar sua operação de vendas.</li>
+            <li>Conheça ferramentas para pesquisar e precificar produtos.</li>
+            <li>Entenda melhor os processos de compra e importação.</li>
+            <li>Construa uma base para tomar decisões mais conscientes.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+
+
+    <section class="faq" id="duvidas">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Perguntas frequentes</span>
+          <h2>Ficou com alguma dúvida?</h2>
+          <p>Veja respostas rápidas sobre os produtos do Método BIG Seller.</p>
+        </div>
+        <div class="faq-list">
+          <details><summary>Preciso comprar todos os produtos?</summary><p>Não. Os quatro produtos têm páginas de compra separadas. Escolha o conteúdo mais adequado ao seu momento e à sua necessidade.</p></details>
+          <details><summary>O Método BIG Seller ensina a vender em quais plataformas?</summary><p>O curso de vendas aborda Shopee, TikTok Shop e Kwai Shop, além de temas como precificação, fornecedores e ferramentas de apoio.</p></details>
+          <details><summary>A mentoria de importação tem encontros ao vivo?</summary><p>A descrição do produto informa aulas gravadas e uma reunião online em grupo uma vez por mês. Consulte a página de compra para conferir as condições atualizadas.</p></details>
+          <details><summary>O curso de Importação Aérea Simplificada aborda o Alibaba?</summary><p>Sim. A descrição do produto inclui encontrar fornecedores internacionais, comprar pelo Alibaba e entender custos, frete, impostos e documentação.</p></details>
+          <details><summary>Funciona pro meu nicho?</summary><p>Sim! O curso serve para qualquer nicho, porque você vai aprender a vender no seu nicho, trabalhando com diferentes tipos de produtos.</p></details>
+          <details><summary>Onde posso acompanhar a Juliana?</summary><p>Você pode acompanhar o conteúdo e as lives pelo TikTok <strong>@eusoujulianafranco</strong>.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="social">
+      <div class="wrap">
+        <span class="eyebrow">Conteúdo e comunidade</span>
+        <h2>Acompanhe as dicas e os bastidores</h2>
+        <p>Acompanhe as lives de segunda a sexta, das 9h15 às 10h15, com dicas práticas sobre vendas online e conteúdos para quem quer desenvolver sua operação.</p>
+        <a class="btn btn-primary" href="https://www.tiktok.com/@eusoujulianafranco" target="_blank" rel="noopener noreferrer">Acompanhar @eusoujulianafranco ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <div><strong>Juliana Franco · Método BIG Seller</strong><div class="disclaimer">Os conteúdos são educacionais. Confira as informações, condições e detalhes atualizados de cada produto na página de compra antes de finalizar o pedido.</div></div>
+      <a href="#inicio" style="color:#fff;text-decoration:none;font-weight:700">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
